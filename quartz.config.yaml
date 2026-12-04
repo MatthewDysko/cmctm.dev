@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: cmctm.github.io/docs
+  baseUrl: matthewdysko.github.io/cmctm.dev
   ignorePatterns:
     - private
     - templates
